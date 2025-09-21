@@ -1,16 +1,48 @@
-## Hi there 👋
+### Hi there ~ <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi">
 
-<!--
-**oday-shikh-orabi/oday-shikh-orabi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Oday**, a university student majoring in **Computer Science – Software Engineering**. 🎓  
+Currently, I’m following the **Programming Advices Roadmap** to become a **Full Stack Web Developer**. 🚀  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+- 🎓 Still studying at university (Computer Science / Software Engineering).  
+- 💻 I already know **C++** and **C#**.  
+- 📚 Currently learning **OOP with C++**, **OOP with C#**, and **SQL / MySQL**.  
+- 🎯 My goal is to become a **Full Stack Web Developer** capable of building complete web applications.
+
+---
+
+## 🚀 What I’m Learning
+![C#](https://img.shields.io/badge/C%23_OOP-000000?style=for-the-badge&logo=c-sharp&logoColor=239120) 
+![C++](https://img.shields.io/badge/C++_OOP-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C) 
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1) 
+![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=sqlite&logoColor=white)
+
+
+---
+
+## 🛠 Skills
+![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![C#](https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=c-sharp&logoColor=239120)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<!-- إحصائيات عامة -->
+![Oday's GitHub stats](https://github-readme-stats.vercel.app/api?username=oday-shikh-orabi&show_icons=true&theme=dark&count_private=true)
+
+<!-- اللغات الأكثر استخداماً -->
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=oday-shikh-orabi&layout=compact&theme=dark&hide=css,html)
+
+
+
+
+## 📫 Connect with Me
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:oday.sheikh.dev@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0077B5)](
+https://www.linkedin.com/in/oday-shikh-orabi-b29596336?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oday-shikh-orabi)  
