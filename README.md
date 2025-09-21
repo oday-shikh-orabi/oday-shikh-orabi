@@ -30,6 +30,21 @@ Currently, I’m following the **Programming Advices Roadmap** to become a **Ful
 
 ---
 
+### 🚀 Future Goal  
+
+I’m planning to learn and improve my skills in:  
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-black?logo=html5&logoColor=E34F26&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CSS3-black?logo=css3&logoColor=1572B6&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/JavaScript-black?logo=javascript&logoColor=F7DF1E&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TypeScript-black?logo=typescript&logoColor=3178C6&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Bootstrap-black?logo=bootstrap&logoColor=7952B3&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TailwindCSS-black?logo=tailwindcss&logoColor=06B6D4&style=for-the-badge" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <!-- إحصائيات عامة -->
